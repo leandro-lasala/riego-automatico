@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Riego automático</title>
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <h1>Riego automático</h1>
+  <p id="actual">Cargando...</p>
+
+  <button id="conectar">Conectar Arduino</button>
+  <button id="simular">Simular lectura</button>
+  <p id="estado"></p>
+
+  <table>
+    <thead><tr><th>Fecha</th><th>Lectura</th><th>Riego</th></tr></thead>
+    <tbody id="filas"></tbody>
+  </table>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
