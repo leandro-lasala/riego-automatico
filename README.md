@@ -29,7 +29,10 @@ Un Arduino Uno mide la humedad de la tierra y prende una bomba de agua cuando es
 | Relé (control) | Pin 4 |
 
 
+## Circuito (Tinkercad)
+
 ![Página de riego automático](Sensordehumedad.png)
+
 
 ## Base de datos
 
